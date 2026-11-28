@@ -13,7 +13,7 @@ SV:Spatially-Varying, ID:Indoor, OD:Outdoor, E:Editable
 Indoor Scenes:
 |Year|Venue|Paper|Repo|Data|SV|ID|OD|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|2026|SIGGRAPH Asia|[LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation](http://arxiv.org/abs/2611.01823)|[Proj](https://stopaimme.github.io/lumen/)|LUMEN DATASET(https://huggingface.co/datasets/BackRabb1t/LUMEN_dataset)|&#10003;|&#10003;|&#10003;|
+|2026|SIGGRAPH Asia|[LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation](http://arxiv.org/abs/2611.01823)|[Proj](https://stopaimme.github.io/lumen/) & [Code](https://github.com/stopaimme/lumen)|[LUMEN DATASET](https://huggingface.co/datasets/BackRabb1t/LUMEN_dataset)|&#10003;|&#10003;|&#10003;|
 |2026|ECCV|[Video Generation Models Are Inherent Lighting Estimators](https://arxiv.org/pdf/2607.04674)|[Proj](https://caiziqi.com/research/)|V-LITESet Dataset||&#10003;|&#10003;|
 |2026|CVPR|[Lighting in Motion: Spatiotemporal HDR Lighting Estimation](https://openaccess.thecvf.com/content/CVPR2026/html/Bolduc_Lighting_in_Motion_Spatiotemporal_HDR_Lighting_Estimation_CVPR_2026_paper.html)|[Code](https://github.com/Eyeline-Labs/LiMo)|[An example dataset](https://drive.google.com/file/d/1iL0aSn9LU9MZat0ezti40iXJwxr9wcRt/view?pli=1)|&#10003;|&#10003;|&#10003;|
 |2026|TIP|[IllumiExp: All-Frequency Illumination Estimation via HEALPix-Guided Diffusion](https://ieeexplore.ieee.org/document/11643487/)|[Code](https://github.com/nauyihsnehs/IllumiExp)|||&#10003;|&#10003;|
